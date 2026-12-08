@@ -1,286 +1,102 @@
 {
-  "generatedAt": 1796440592820,
+  "generatedAt": 1796714696311,
   "criteria": "v1: cercanía a soporte + RSI bajo + motor de análogos alcista (provisional)",
   "results": [
     {
-      "ticker": "AMD",
-      "price": 451.14001,
-      "score": 7,
+      "ticker": "AAPL",
+      "price": 349.45999,
+      "score": 6.8,
       "reasons": [
-        "Precio a 0.0% del Soporte 1 (451.00) — +4.0",
-        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
+        "Precio a 0.4% del Soporte 1 (348.15) — +3.8",
+        "Motor de análogos: 93% de casos similares subieron a 130 velas — +3.0"
       ],
-      "rsi": 45.56558947795443,
-      "support": 451,
-      "resistance": 463.20999,
+      "rsi": 50.831532591122496,
+      "support": 348.14999,
+      "resistance": 351.58,
       "analogDirection": "bullish",
-      "analogPctPositive": 1
+      "analogPctPositive": 0.925
     },
     {
       "ticker": "CSCO",
-      "price": 109.46,
-      "score": 6.9,
-      "reasons": [
-        "Precio a 0.2% del Soporte 1 (109.23) — +3.9",
-        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
-      ],
-      "rsi": 62.501666693197095,
-      "support": 109.23,
-      "resistance": 110.059998,
-      "analogDirection": "bullish",
-      "analogPctPositive": 1
-    },
-    {
-      "ticker": "ARKG",
-      "price": 45.36,
+      "price": 110.64,
       "score": 6.7,
       "reasons": [
-        "Precio a 0.5% del Soporte 1 (45.13) — +3.7",
+        "Precio a 0.5% del Soporte 1 (110.06) — +3.7",
         "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
       ],
-      "rsi": 51.725683412987145,
-      "support": 45.13,
-      "resistance": 45.73458,
-      "analogDirection": "bullish",
-      "analogPctPositive": 1
-    },
-    {
-      "ticker": "AAPL",
-      "price": 345.87,
-      "score": 6.6,
-      "reasons": [
-        "Precio a 0.8% del Soporte 1 (342.99) — +3.6",
-        "Motor de análogos: 90% de casos similares subieron a 130 velas — +3.0"
-      ],
-      "rsi": 46.866102998112936,
-      "support": 342.98999,
-      "resistance": 345.90705618,
-      "analogDirection": "bullish",
-      "analogPctPositive": 0.9
-    },
-    {
-      "ticker": "TSM",
-      "price": 358.41,
-      "score": 6.6,
-      "reasons": [
-        "Precio a 1.1% del Soporte 1 (354.64) — +3.5",
-        "RSI(14) en 44.2 — +0.1",
-        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
-      ],
-      "rsi": 44.19128836361651,
-      "support": 354.64386786,
-      "resistance": 383.03418618,
-      "analogDirection": "bullish",
-      "analogPctPositive": 1
-    },
-    {
-      "ticker": "AVGO",
-      "price": 317.17999,
-      "score": 6.5,
-      "reasons": [
-        "Precio a 1.1% del Soporte 1 (313.76) — +3.5",
-        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
-      ],
-      "rsi": 45.88304181002714,
-      "support": 313.75666333333334,
-      "resistance": 319.765,
-      "analogDirection": "bullish",
-      "analogPctPositive": 1
-    },
-    {
-      "ticker": "GLW",
-      "price": 112.93,
-      "score": 6.1,
-      "reasons": [
-        "Precio a 1.9% del Soporte 1 (110.79) — +3.1",
-        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
-      ],
-      "rsi": 48.06643949123372,
-      "support": 110.79024,
-      "resistance": 114.019997,
-      "analogDirection": "bullish",
-      "analogPctPositive": 1
-    },
-    {
-      "ticker": "SNDK",
-      "price": 102.46,
-      "score": 6,
-      "reasons": [
-        "Precio a 1.9% del Soporte 1 (100.50) — +3.0",
-        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
-      ],
-      "rsi": 45.464461724485645,
-      "support": 100.49625,
-      "resistance": 103.756307642,
-      "analogDirection": "bullish",
-      "analogPctPositive": 1
-    },
-    {
-      "ticker": "AMZN",
-      "price": 254.52,
-      "score": 5.8,
-      "reasons": [
-        "Precio a 1.1% del Soporte 1 (251.69) — +3.4",
-        "Motor de análogos: 78% de casos similares subieron a 130 velas — +2.4"
-      ],
-      "rsi": 48.02787429823803,
-      "support": 251.69243691000003,
-      "resistance": 254.765,
-      "analogDirection": "bullish",
-      "analogPctPositive": 0.775
-    },
-    {
-      "ticker": "MARA",
-      "price": 5.075,
-      "score": 5.7,
-      "reasons": [
-        "Precio a 3.1% del Soporte 1 (4.92) — +2.5",
-        "RSI(14) en 35.8 — +1.1",
-        "Motor de análogos: 75% de casos similares subieron a 130 velas — +2.1"
-      ],
-      "rsi": 35.82607470939864,
-      "support": 4.92,
-      "resistance": 5.69,
-      "analogDirection": "bullish",
-      "analogPctPositive": 0.75
-    },
-    {
-      "ticker": "GE",
-      "price": 336.82001,
-      "score": 5.6,
-      "reasons": [
-        "Precio a 0.3% del Soporte 1 (335.98) — +3.9",
-        "Motor de análogos: 70% de casos similares subieron a 130 velas — +1.7"
-      ],
-      "rsi": 58.51926582683536,
-      "support": 335.97666666666663,
-      "resistance": 343.16000499999996,
-      "analogDirection": "bullish",
-      "analogPctPositive": 0.7
-    },
-    {
-      "ticker": "GOOGL",
-      "price": 285.39001,
-      "score": 5.5,
-      "reasons": [
-        "Precio a 2.9% del Soporte 1 (277.00) — +2.5",
-        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
-      ],
-      "rsi": 45.561545000393345,
-      "support": 276.9950085,
-      "resistance": 288.78450999999995,
+      "rsi": 63.78409192511438,
+      "support": 110.059998,
+      "resistance": 111.47348,
       "analogDirection": "bullish",
       "analogPctPositive": 1
     },
     {
       "ticker": "RIOT",
-      "price": 18.63,
-      "score": 5.4,
+      "price": 17.54,
+      "score": 6.6,
       "reasons": [
-        "Precio a 0.6% del Soporte 1 (18.51) — +3.7",
-        "Motor de análogos: 70% de casos similares subieron a 130 velas — +1.7"
+        "Precio a 0.8% del Soporte 1 (17.39) — +3.6",
+        "Motor de análogos: 88% de casos similares subieron a 130 velas — +3.0"
       ],
-      "rsi": 54.56748890127293,
-      "support": 18.511499999999998,
-      "resistance": 18.76,
+      "rsi": 49.686165301418804,
+      "support": 17.391,
+      "resistance": 17.862,
       "analogDirection": "bullish",
-      "analogPctPositive": 0.7
+      "analogPctPositive": 0.875
     },
     {
-      "ticker": "ASTS",
-      "price": 27.94,
-      "score": 5.3,
+      "ticker": "MU",
+      "price": 678.12,
+      "score": 6.4,
       "reasons": [
-        "Precio a 1.3% del Soporte 1 (27.58) — +3.4",
-        "RSI(14) en 41.1 — +0.5",
-        "Motor de análogos: 68% de casos similares subieron a 130 velas — +1.5"
+        "Precio a 1.5% del Soporte 1 (668.10) — +3.3",
+        "RSI(14) en 43.9 — +0.1",
+        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
       ],
-      "rsi": 41.14281739066624,
-      "support": 27.58,
-      "resistance": 33.752120428,
+      "rsi": 43.90090864159801,
+      "support": 668.0962535799999,
+      "resistance": 761.14268927,
       "analogDirection": "bullish",
-      "analogPctPositive": 0.675
+      "analogPctPositive": 1
     },
     {
-      "ticker": "MSFT",
-      "price": 450,
-      "score": 4.9,
+      "ticker": "AMZN",
+      "price": 255.25999,
+      "score": 6.3,
       "reasons": [
-        "Precio a 7.2% del Soporte 1 (417.56) — +0.4",
-        "RSI(14) en 27.1 — +2.2",
+        "Precio a 0.2% del Soporte 1 (254.76) — +3.9",
         "Motor de análogos: 78% de casos similares subieron a 130 velas — +2.4"
       ],
-      "rsi": 27.053904971393493,
-      "support": 417.55668000000003,
-      "resistance": 459.55594428,
+      "rsi": 48.59503078293638,
+      "support": 254.765,
+      "resistance": 257.660007,
       "analogDirection": "bullish",
       "analogPctPositive": 0.775
     },
     {
-      "ticker": "KO",
-      "price": 95.72,
-      "score": 4.7,
+      "ticker": "ARKG",
+      "price": 44.6,
+      "score": 6.2,
       "reasons": [
-        "Precio a 0.4% del Soporte 1 (95.37) — +3.8",
-        "Motor de análogos: 60% de casos similares subieron a 130 velas — +0.9"
+        "Precio a 1.6% del Soporte 1 (43.89) — +3.2",
+        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
       ],
-      "rsi": 51.09627433212589,
-      "support": 95.37,
-      "resistance": 97.15426,
+      "rsi": 49.570762048237555,
+      "support": 43.89,
+      "resistance": 44.755,
       "analogDirection": "bullish",
-      "analogPctPositive": 0.6
-    },
-    {
-      "ticker": "WMT",
-      "price": 126.76,
-      "score": 4.7,
-      "reasons": [
-        "Precio a 0.7% del Soporte 1 (125.86) — +3.6",
-        "Motor de análogos: 63% de casos similares subieron a 130 velas — +1.1"
-      ],
-      "rsi": 52.200960205680076,
-      "support": 125.86456,
-      "resistance": 129.85001,
-      "analogDirection": "bullish",
-      "analogPctPositive": 0.625
-    },
-    {
-      "ticker": "TSLA",
-      "price": 410.64999,
-      "score": 4.5,
-      "reasons": [
-        "Precio a 1.5% del Soporte 1 (404.40) — +3.2",
-        "Motor de análogos: 65% de casos similares subieron a 130 velas — +1.3"
-      ],
-      "rsi": 56.62257102294737,
-      "support": 404.39999,
-      "resistance": 414.23001,
-      "analogDirection": "bullish",
-      "analogPctPositive": 0.65
-    },
-    {
-      "ticker": "XYZ",
-      "price": 76.94,
-      "score": 4.5,
-      "reasons": [
-        "Precio a 1.5% del Soporte 1 (75.78) — +3.2",
-        "Motor de análogos: 65% de casos similares subieron a 130 velas — +1.3"
-      ],
-      "rsi": 47.303614318230615,
-      "support": 75.78,
-      "resistance": 77.08015,
-      "analogDirection": "bullish",
-      "analogPctPositive": 0.65
+      "analogPctPositive": 1
     },
     {
       "ticker": "NVDA",
-      "price": 138.81,
-      "score": 4.3,
+      "price": 130.87,
+      "score": 6.1,
       "reasons": [
-        "RSI(14) en 34.6 — +1.3",
+        "Precio a 4.9% del Soporte 1 (124.50) — +1.6",
+        "RSI(14) en 31.8 — +1.6",
         "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
       ],
-      "rsi": 34.557535063222545,
+      "rsi": 31.812409463424927,
       "support": 124.5,
       "resistance": 148.8,
       "analogDirection": "bullish",
@@ -288,274 +104,466 @@
     },
     {
       "ticker": "ASML",
-      "price": 1323.34998,
-      "score": 4.2,
+      "price": 1333.56995,
+      "score": 5.7,
       "reasons": [
-        "Precio a 6.7% del Soporte 1 (1235.10) — +0.7",
-        "RSI(14) en 40.8 — +0.5",
+        "Precio a 3.3% del Soporte 1 (1289.00) — +2.3",
+        "RSI(14) en 41.8 — +0.4",
         "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
       ],
-      "rsi": 40.75281849471596,
-      "support": 1235.099976,
+      "rsi": 41.84679824573284,
+      "support": 1289,
       "resistance": 1355.050049,
       "analogDirection": "bullish",
       "analogPctPositive": 1
     },
     {
-      "ticker": "IAU",
-      "price": 71.13,
-      "score": 3.9,
+      "ticker": "XYZ",
+      "price": 77.87,
+      "score": 5.6,
       "reasons": [
-        "Precio a 2.4% del Soporte 1 (69.45) — +2.8",
+        "Precio a 0.2% del Soporte 1 (77.74) — +3.9",
+        "Motor de análogos: 70% de casos similares subieron a 130 velas — +1.7"
+      ],
+      "rsi": 49.1542576829159,
+      "support": 77.73583333333333,
+      "resistance": 79.69916666666667,
+      "analogDirection": "bullish",
+      "analogPctPositive": 0.7
+    },
+    {
+      "ticker": "GOOGL",
+      "price": 287.75,
+      "score": 5.1,
+      "reasons": [
+        "Precio a 3.7% del Soporte 1 (277.00) — +2.1",
+        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
+      ],
+      "rsi": 47.05646287843278,
+      "support": 276.9950085,
+      "resistance": 288.78450999999995,
+      "analogDirection": "bullish",
+      "analogPctPositive": 1
+    },
+    {
+      "ticker": "GE",
+      "price": 332.60999,
+      "score": 5,
+      "reasons": [
+        "Precio a 1.0% del Soporte 1 (329.24) — +3.5",
+        "Motor de análogos: 68% de casos similares subieron a 130 velas — +1.5"
+      ],
+      "rsi": 55.16061076121891,
+      "support": 329.240005,
+      "resistance": 333.605,
+      "analogDirection": "bullish",
+      "analogPctPositive": 0.675
+    },
+    {
+      "ticker": "TSLA",
+      "price": 368.12,
+      "score": 4.6,
+      "reasons": [
+        "Precio a 0.5% del Soporte 1 (366.37) — +3.8",
+        "RSI(14) en 43.1 — +0.2",
+        "Motor de análogos: 57% de casos similares subieron a 130 velas — +0.6"
+      ],
+      "rsi": 43.06819521875826,
+      "support": 366.3675,
+      "resistance": 381.40154,
+      "analogDirection": "neutral",
+      "analogPctPositive": 0.575
+    },
+    {
+      "ticker": "GLW",
+      "price": 107.099998,
+      "score": 4.6,
+      "reasons": [
+        "Precio a 4.9% del Soporte 1 (101.83) — +1.5",
+        "RSI(14) en 44.4 — +0.1",
+        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
+      ],
+      "rsi": 44.35117342290481,
+      "support": 101.83,
+      "resistance": 110.79024,
+      "analogDirection": "bullish",
+      "analogPctPositive": 1
+    },
+    {
+      "ticker": "TSM",
+      "price": 340.79999,
+      "score": 4.3,
+      "reasons": [
+        "Precio a 6.5% del Soporte 1 (318.48) — +0.7",
+        "RSI(14) en 40.2 — +0.6",
+        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
+      ],
+      "rsi": 40.171958806916635,
+      "support": 318.48001,
+      "resistance": 351.19,
+      "analogDirection": "bullish",
+      "analogPctPositive": 1
+    },
+    {
+      "ticker": "SLV",
+      "price": 40.89,
+      "score": 4.2,
+      "reasons": [
+        "Precio a 0.1% del Soporte 1 (40.86) — +4.0",
+        "RSI(14) en 43.3 — +0.2"
+      ],
+      "rsi": 43.28729584522684,
+      "support": 40.86362,
+      "resistance": 44.11,
+      "analogDirection": "bearish",
+      "analogPctPositive": 0.325
+    },
+    {
+      "ticker": "AMD",
+      "price": 428.69,
+      "score": 4.2,
+      "reasons": [
+        "Precio a 6.2% del Soporte 1 (402.10) — +0.9",
+        "RSI(14) en 42.9 — +0.3",
+        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
+      ],
+      "rsi": 42.8809273297029,
+      "support": 402.10001,
+      "resistance": 432.05767642,
+      "analogDirection": "bullish",
+      "analogPctPositive": 1
+    },
+    {
+      "ticker": "ZETA",
+      "price": 33.54,
+      "score": 4,
+      "reasons": [
+        "Precio a 2.2% del Soporte 1 (32.81) — +2.9",
         "Motor de análogos: 63% de casos similares subieron a 130 velas — +1.1"
       ],
-      "rsi": 48.575131869868535,
+      "rsi": 49.09277325091164,
+      "support": 32.81,
+      "resistance": 34.19,
+      "analogDirection": "bullish",
+      "analogPctPositive": 0.625
+    },
+    {
+      "ticker": "IAU",
+      "price": 71.050003,
+      "score": 3.9,
+      "reasons": [
+        "Precio a 2.3% del Soporte 1 (69.45) — +2.9",
+        "Motor de análogos: 63% de casos similares subieron a 130 velas — +1.1"
+      ],
+      "rsi": 48.303348345092935,
       "support": 69.446819358,
       "resistance": 72.57333316666666,
       "analogDirection": "bullish",
       "analogPctPositive": 0.625
     },
     {
-      "ticker": "MELI",
-      "price": 1479.54004,
+      "ticker": "ARM",
+      "price": 153.85001,
       "score": 3.9,
       "reasons": [
-        "Precio a 0.7% del Soporte 1 (1469.01) — +3.6",
-        "RSI(14) en 42.6 — +0.3"
-      ],
-      "rsi": 42.58011975270254,
-      "support": 1469.01001,
-      "resistance": 1490.28647144,
-      "analogDirection": "bearish",
-      "analogPctPositive": 0.275
-    },
-    {
-      "ticker": "ZETA",
-      "price": 35.54,
-      "score": 3.8,
-      "reasons": [
-        "Precio a 2.1% del Soporte 1 (34.80) — +3.0",
-        "Motor de análogos: 60% de casos similares subieron a 130 velas — +0.9"
-      ],
-      "rsi": 55.573165789234146,
-      "support": 34.8,
-      "resistance": 35.75,
-      "analogDirection": "bullish",
-      "analogPctPositive": 0.6
-    },
-    {
-      "ticker": "META",
-      "price": 625.70001,
-      "score": 3.7,
-      "reasons": [
-        "Precio a 0.6% del Soporte 1 (622.03) — +3.7"
-      ],
-      "rsi": 48.76281839718465,
-      "support": 622.0260576400001,
-      "resistance": 650.302505,
-      "analogDirection": "bearish",
-      "analogPctPositive": 0.3
-    },
-    {
-      "ticker": "INTC",
-      "price": 58.51,
-      "score": 3.3,
-      "reasons": [
-        "RSI(14) en 42.7 — +0.3",
-        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
-      ],
-      "rsi": 42.728680266439056,
-      "support": 51.51,
-      "resistance": 59.77,
-      "analogDirection": "bullish",
-      "analogPctPositive": 1
-    },
-    {
-      "ticker": "SLV",
-      "price": 41.72,
-      "score": 3,
-      "reasons": [
-        "Precio a 2.1% del Soporte 1 (40.86) — +3.0"
-      ],
-      "rsi": 45.74411208802887,
-      "support": 40.86362,
-      "resistance": 44.11,
-      "analogDirection": "bearish",
-      "analogPctPositive": 0.4
-    },
-    {
-      "ticker": "MU",
-      "price": 727.080017,
-      "score": 3,
-      "reasons": [
-        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
-      ],
-      "rsi": 47.854585896804736,
-      "support": 668.0962535799999,
-      "resistance": 761.14268927,
-      "analogDirection": "bullish",
-      "analogPctPositive": 1
-    },
-    {
-      "ticker": "MRVL",
-      "price": 151.91,
-      "score": 3,
-      "reasons": [
-        "RSI(14) en 44.9 — +0.0",
-        "Motor de análogos: 95% de casos similares subieron a 130 velas — +3.0"
-      ],
-      "rsi": 44.89014528969691,
-      "support": 132.53999,
-      "resistance": 154.50999,
-      "analogDirection": "bullish",
-      "analogPctPositive": 0.95
-    },
-    {
-      "ticker": "V",
-      "price": 430.97,
-      "score": 3,
-      "reasons": [
-        "Precio a 2.1% del Soporte 1 (422.06) — +3.0"
-      ],
-      "rsi": 60.48003390157543,
-      "support": 422.05672764,
-      "resistance": 430.98999,
-      "analogDirection": "bearish",
-      "analogPctPositive": 0.25
-    },
-    {
-      "ticker": "ARM",
-      "price": 161.39,
-      "score": 2.9,
-      "reasons": [
-        "RSI(14) en 40.1 — +0.6",
+        "Precio a 6.7% del Soporte 1 (143.55) — +0.7",
+        "RSI(14) en 38.0 — +0.8",
         "Motor de análogos: 78% de casos similares subieron a 130 velas — +2.4"
       ],
-      "rsi": 40.137920875389405,
+      "rsi": 37.96022471481718,
       "support": 143.55,
       "resistance": 163.13,
       "analogDirection": "bullish",
       "analogPctPositive": 0.775
     },
     {
+      "ticker": "INTC",
+      "price": 55.64,
+      "score": 3.9,
+      "reasons": [
+        "Precio a 7.4% del Soporte 1 (51.51) — +0.3",
+        "RSI(14) en 40.0 — +0.6",
+        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
+      ],
+      "rsi": 40.03391806238841,
+      "support": 51.51,
+      "resistance": 59.77,
+      "analogDirection": "bullish",
+      "analogPctPositive": 1
+    },
+    {
+      "ticker": "KO",
+      "price": 96.34,
+      "score": 3.9,
+      "reasons": [
+        "Precio a 1.0% del Soporte 1 (95.37) — +3.5",
+        "Motor de análogos: 55% de casos similares subieron a 130 velas — +0.4"
+      ],
+      "rsi": 53.579907329752125,
+      "support": 95.37,
+      "resistance": 97.15426,
+      "analogDirection": "neutral",
+      "analogPctPositive": 0.55
+    },
+    {
+      "ticker": "MARA",
+      "price": 4.75,
+      "score": 3.9,
+      "reasons": [
+        "RSI(14) en 33.7 — +1.4",
+        "Motor de análogos: 80% de casos similares subieron a 130 velas — +2.6"
+      ],
+      "rsi": 33.65932855203222,
+      "support": null,
+      "resistance": 4.92,
+      "analogDirection": "bullish",
+      "analogPctPositive": 0.8
+    },
+    {
+      "ticker": "META",
+      "price": 650.59998,
+      "score": 3.8,
+      "reasons": [
+        "Precio a 0.3% del Soporte 1 (648.45) — +3.8"
+      ],
+      "rsi": 55.10884365735293,
+      "support": 648.45001,
+      "resistance": 658.545015,
+      "analogDirection": "bearish",
+      "analogPctPositive": 0.375
+    },
+    {
+      "ticker": "AVGO",
+      "price": 310.22,
+      "score": 3.8,
+      "reasons": [
+        "Precio a 6.6% del Soporte 1 (289.77) — +0.7",
+        "RSI(14) en 44.0 — +0.1",
+        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
+      ],
+      "rsi": 43.971432856751804,
+      "support": 289.76999,
+      "resistance": 311.11222214,
+      "analogDirection": "bullish",
+      "analogPctPositive": 1
+    },
+    {
+      "ticker": "WMT",
+      "price": 125.72,
+      "score": 3.7,
+      "reasons": [
+        "Precio a 2.2% del Soporte 1 (122.90) — +2.9",
+        "Motor de análogos: 60% de casos similares subieron a 130 velas — +0.9"
+      ],
+      "rsi": 49.347810975935865,
+      "support": 122.89999966666666,
+      "resistance": 125.86456,
+      "analogDirection": "bullish",
+      "analogPctPositive": 0.6
+    },
+    {
+      "ticker": "V",
+      "price": 433.56,
+      "score": 3.7,
+      "reasons": [
+        "Precio a 0.6% del Soporte 1 (430.99) — +3.7"
+      ],
+      "rsi": 62.07587719543313,
+      "support": 430.98999,
+      "resistance": 442.23001,
+      "analogDirection": "bearish",
+      "analogPctPositive": 0.25
+    },
+    {
+      "ticker": "SNDK",
+      "price": 90.83,
+      "score": 3.6,
+      "reasons": [
+        "RSI(14) en 40.4 — +0.6",
+        "Motor de análogos: 100% de casos similares subieron a 130 velas — +3.0"
+      ],
+      "rsi": 40.396488072698,
+      "support": 67.019997,
+      "resistance": 100.49625,
+      "analogDirection": "bullish",
+      "analogPctPositive": 1
+    },
+    {
+      "ticker": "MSFT",
+      "price": 458.57001,
+      "score": 3.4,
+      "reasons": [
+        "RSI(14) en 32.5 — +1.5",
+        "Motor de análogos: 73% de casos similares subieron a 130 velas — +1.9"
+      ],
+      "rsi": 32.4585929677762,
+      "support": 417.55668000000003,
+      "resistance": 469.50481714,
+      "analogDirection": "bullish",
+      "analogPctPositive": 0.725
+    },
+    {
+      "ticker": "COIN",
+      "price": 98.55,
+      "score": 3.4,
+      "reasons": [
+        "Precio a 3.7% del Soporte 1 (94.88) — +2.1",
+        "RSI(14) en 34.6 — +1.2"
+      ],
+      "rsi": 34.58975060017953,
+      "support": 94.88,
+      "resistance": 113.62,
+      "analogDirection": "neutral",
+      "analogPctPositive": 0.475
+    },
+    {
+      "ticker": "MRVL",
+      "price": 146.71001,
+      "score": 3.2,
+      "reasons": [
+        "RSI(14) en 43.0 — +0.2",
+        "Motor de análogos: 90% de casos similares subieron a 130 velas — +3.0"
+      ],
+      "rsi": 42.976276162305496,
+      "support": 132.53999,
+      "resistance": 154.50999,
+      "analogDirection": "bullish",
+      "analogPctPositive": 0.9
+    },
+    {
+      "ticker": "RKLB",
+      "price": 54.49,
+      "score": 3.1,
+      "reasons": [
+        "Precio a 5.1% del Soporte 1 (51.69) — +1.4",
+        "Motor de análogos: 70% de casos similares subieron a 130 velas — +1.7"
+      ],
+      "rsi": 48.58616393907459,
+      "support": 51.68794,
+      "resistance": 59.19922,
+      "analogDirection": "bullish",
+      "analogPctPositive": 0.7
+    },
+    {
+      "ticker": "CIFR",
+      "price": 6.8,
+      "score": 2.8,
+      "reasons": [
+        "Motor de análogos: 83% de casos similares subieron a 130 velas — +2.8"
+      ],
+      "rsi": 45.892811571032034,
+      "support": 5.071,
+      "resistance": 7.225,
+      "analogDirection": "bullish",
+      "analogPctPositive": 0.825
+    },
+    {
       "ticker": "NOW",
-      "price": 84.46,
+      "price": 83.49,
       "score": 2.4,
       "reasons": [
-        "RSI(14) en 25.4 — +2.4"
+        "RSI(14) en 24.6 — +2.4"
       ],
-      "rsi": 25.36384455878084,
+      "rsi": 24.6497741678062,
       "support": null,
       "resistance": 86.85,
       "analogDirection": "bearish",
       "analogPctPositive": 0.4
     },
     {
-      "ticker": "CIFR",
-      "price": 7,
-      "score": 2.4,
-      "reasons": [
-        "Motor de análogos: 78% de casos similares subieron a 130 velas — +2.4"
-      ],
-      "rsi": 47.397378703243255,
-      "support": 5.071,
-      "resistance": 7.225,
-      "analogDirection": "bullish",
-      "analogPctPositive": 0.775
-    },
-    {
-      "ticker": "COIN",
-      "price": 91.32,
-      "score": 2.1,
-      "reasons": [
-        "RSI(14) en 27.7 — +2.1"
-      ],
-      "rsi": 27.659245982462863,
-      "support": null,
-      "resistance": 94.88,
-      "analogDirection": "bearish",
-      "analogPctPositive": 0.375
-    },
-    {
-      "ticker": "RKLB",
-      "price": 55.93,
-      "score": 2.1,
-      "reasons": [
-        "Precio a 7.6% del Soporte 1 (51.69) — +0.2",
-        "Motor de análogos: 73% de casos similares subieron a 130 velas — +1.9"
-      ],
-      "rsi": 50.392123153127244,
-      "support": 51.68794,
-      "resistance": 59.19922,
-      "analogDirection": "bullish",
-      "analogPctPositive": 0.725
-    },
-    {
       "ticker": "SOFI",
-      "price": 12.94,
-      "score": 1.2,
+      "price": 12.69,
+      "score": 2.3,
       "reasons": [
-        "Precio a 7.7% del Soporte 1 (11.95) — +0.2",
-        "RSI(14) en 36.2 — +1.1"
+        "Precio a 5.8% del Soporte 1 (11.95) — +1.1",
+        "RSI(14) en 34.6 — +1.2"
       ],
-      "rsi": 36.241056882592,
+      "rsi": 34.59245789908687,
       "support": 11.95,
       "resistance": 13.56463,
-      "analogDirection": "bearish",
-      "analogPctPositive": 0.4
+      "analogDirection": "neutral",
+      "analogPctPositive": 0.5
+    },
+    {
+      "ticker": "SMCI",
+      "price": 23.08,
+      "score": 2.1,
+      "reasons": [
+        "RSI(14) en 38.0 — +0.8",
+        "Motor de análogos: 65% de casos similares subieron a 130 velas — +1.3"
+      ],
+      "rsi": 38.033350979857836,
+      "support": 21.02,
+      "resistance": 25.81,
+      "analogDirection": "bullish",
+      "analogPctPositive": 0.65
+    },
+    {
+      "ticker": "ASTS",
+      "price": 26.89,
+      "score": 2,
+      "reasons": [
+        "RSI(14) en 39.4 — +0.7",
+        "Motor de análogos: 65% de casos similares subieron a 130 velas — +1.3"
+      ],
+      "rsi": 39.425424157615744,
+      "support": 22.5,
+      "resistance": 27.58,
+      "analogDirection": "bullish",
+      "analogPctPositive": 0.65
     },
     {
       "ticker": "ORCL",
-      "price": 97.52,
-      "score": 1.2,
+      "price": 94.8,
+      "score": 1.4,
       "reasons": [
-        "RSI(14) en 35.2 — +1.2"
+        "RSI(14) en 33.7 — +1.4"
       ],
-      "rsi": 35.198927687368,
+      "rsi": 33.67746136241905,
       "support": null,
       "resistance": 99.34,
       "analogDirection": "bearish",
       "analogPctPositive": 0.25
     },
     {
-      "ticker": "SMCI",
-      "price": 24.53,
-      "score": 1.1,
-      "reasons": [
-        "RSI(14) en 41.6 — +0.4",
-        "Motor de análogos: 57% de casos similares subieron a 130 velas — +0.6"
-      ],
-      "rsi": 41.565608826389955,
-      "support": 21.02,
-      "resistance": 25.81,
-      "analogDirection": "neutral",
-      "analogPctPositive": 0.575
-    },
-    {
       "ticker": "ONDS",
-      "price": 4.34,
-      "score": 0.5,
+      "price": 4.07,
+      "score": 1.4,
       "reasons": [
-        "RSI(14) en 40.8 — +0.5"
+        "RSI(14) en 37.3 — +0.9",
+        "Motor de análogos: 55% de casos similares subieron a 130 velas — +0.4"
       ],
-      "rsi": 40.77944983611913,
+      "rsi": 37.250755943928155,
       "support": 3.48,
       "resistance": 4.375,
       "analogDirection": "neutral",
-      "analogPctPositive": 0.525
+      "analogPctPositive": 0.55
     },
     {
       "ticker": "URNJ",
-      "price": 14.95,
-      "score": 0.2,
+      "price": 14.72,
+      "score": 0.4,
       "reasons": [
-        "RSI(14) en 43.4 — +0.2"
+        "RSI(14) en 41.9 — +0.4"
       ],
-      "rsi": 43.40188867294377,
+      "rsi": 41.94617331558535,
       "support": 12.55,
       "resistance": 16.0405395,
       "analogDirection": "bearish",
-      "analogPctPositive": 0.375
+      "analogPctPositive": 0.4
+    },
+    {
+      "ticker": "MELI",
+      "price": 1467.099976,
+      "score": 0.4,
+      "reasons": [
+        "RSI(14) en 41.3 — +0.4"
+      ],
+      "rsi": 41.33649766340075,
+      "support": 1333.54004,
+      "resistance": 1469.01001,
+      "analogDirection": "bearish",
+      "analogPctPositive": 0.25
     }
   ]
 }
