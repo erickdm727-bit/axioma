@@ -1,43 +1,43 @@
 {
-  "generatedAt": 1797010407178,
+  "generatedAt": 1797533348100,
   "tickers": {
     "CIFR": {
-      "price": 6.89,
+      "price": 7.355,
       "sr": {
-        "support": 6.235,
-        "resistance": 7.225,
+        "support": 7.225,
+        "resistance": 7.4399999999999995,
         "supports": [
-          {
-            "price": 6.235,
-            "n": 1,
-            "type": "pivot"
-          },
-          {
-            "price": 5.071,
-            "n": 2,
-            "type": "pivot"
-          },
-          {
-            "price": 4.89,
-            "n": 3,
-            "type": "pivot"
-          }
-        ],
-        "resistances": [
           {
             "price": 7.225,
             "n": 1,
             "type": "pivot"
           },
           {
-            "price": 7.4399999999999995,
+            "price": 6.235,
             "n": 2,
             "type": "pivot"
           },
           {
-            "price": 7.67,
+            "price": 5.071,
             "n": 3,
             "type": "pivot"
+          }
+        ],
+        "resistances": [
+          {
+            "price": 7.4399999999999995,
+            "n": 1,
+            "type": "pivot"
+          },
+          {
+            "price": 7.67,
+            "n": 2,
+            "type": "pivot"
+          },
+          {
+            "price": 8.069485,
+            "n": 3,
+            "type": "confluencia"
           }
         ],
         "quarterlyPivot": {
@@ -49,43 +49,13 @@
         }
       },
       "alert": {
-        "urgent": false,
-        "icon": "◇",
-        "text": "Precio a 9.5% arriba del Soporte 1 (6.24 USD) y 4.9% debajo de la Resistencia 1 (7.22 USD) — sin niveles clave inmediatos que vigilar."
+        "urgent": true,
+        "icon": "⚠",
+        "cls": "mixed",
+        "title": "Cerca de un soporte — zona de riesgo",
+        "text": "Estás a 1.8% de tocar el Soporte 1 (7.22 USD). Si se rompe, el siguiente soporte está en 6.24 USD."
       },
       "daily": [
-        {
-          "datetime": "2026-08-06",
-          "open": 18.065001,
-          "high": 19.595,
-          "low": 17.7,
-          "close": 18.21,
-          "volume": 31003300
-        },
-        {
-          "datetime": "2026-08-07",
-          "open": 18.73,
-          "high": 19.049999,
-          "low": 16.945,
-          "close": 17.18,
-          "volume": 45182300
-        },
-        {
-          "datetime": "2026-08-10",
-          "open": 17.51,
-          "high": 17.51,
-          "low": 16.2,
-          "close": 16.33,
-          "volume": 33634300
-        },
-        {
-          "datetime": "2026-08-11",
-          "open": 17.19,
-          "high": 18.245,
-          "low": 16.974,
-          "close": 17.21,
-          "volume": 32584400
-        },
         {
           "datetime": "2026-08-12",
           "open": 18.575,
@@ -764,57 +734,89 @@
           "high": 8.07,
           "low": 7.235,
           "close": 7.38,
-          "volume": 61110700
+          "volume": 61349800
         },
         {
           "datetime": "2026-12-11",
           "open": 7.735,
-          "high": 7.8,
-          "low": 6.665,
-          "close": 6.89,
-          "volume": 2168056
+          "high": 7.81,
+          "low": 6.56,
+          "close": 6.62,
+          "volume": 58799400
+        },
+        {
+          "datetime": "2026-12-14",
+          "open": 6.53,
+          "high": 6.915,
+          "low": 6.2,
+          "close": 6.41,
+          "volume": 46467400
+        },
+        {
+          "datetime": "2026-12-15",
+          "open": 6.4,
+          "high": 6.849,
+          "low": 6.092,
+          "close": 6.28,
+          "volume": 36440000
+        },
+        {
+          "datetime": "2026-12-16",
+          "open": 6.49,
+          "high": 6.69,
+          "low": 5.88,
+          "close": 6.59,
+          "volume": 37817700
+        },
+        {
+          "datetime": "2026-12-17",
+          "open": 6.91,
+          "high": 8.085,
+          "low": 6.91,
+          "close": 7.355,
+          "volume": 5912381
         }
       ],
-      "updatedAt": 1797010366505,
+      "updatedAt": 1797533307808,
       "error": null
     },
     "RIOT": {
-      "price": 17.35,
+      "price": 17.57,
       "sr": {
-        "support": 16.888174,
-        "resistance": 17.391,
+        "support": 17.391,
+        "resistance": 17.862,
         "supports": [
-          {
-            "price": 16.888174,
-            "n": 1,
-            "type": "fib"
-          },
-          {
-            "price": 16.445,
-            "n": 2,
-            "type": "pivot"
-          },
-          {
-            "price": 16.067333333333327,
-            "n": 3,
-            "type": "qpivot"
-          }
-        ],
-        "resistances": [
           {
             "price": 17.391,
             "n": 1,
             "type": "pivot"
           },
           {
-            "price": 17.862,
+            "price": 16.888174,
             "n": 2,
+            "type": "fib"
+          },
+          {
+            "price": 16.445,
+            "n": 3,
+            "type": "pivot"
+          }
+        ],
+        "resistances": [
+          {
+            "price": 17.862,
+            "n": 1,
             "type": "pivot"
           },
           {
             "price": 18.511499999999998,
-            "n": 3,
+            "n": 2,
             "type": "fib"
+          },
+          {
+            "price": 18.76,
+            "n": 3,
+            "type": "pivot"
           }
         ],
         "quarterlyPivot": {
@@ -827,44 +829,12 @@
       },
       "alert": {
         "urgent": true,
-        "icon": "◆",
+        "icon": "⚠",
         "cls": "mixed",
-        "title": "Cerca de una resistencia",
-        "text": "Estás a 0.2% de la Resistencia 1 (17.39 USD). Si la rompe, la siguiente resistencia está en 17.86 USD."
+        "title": "Cerca de un soporte — zona de riesgo",
+        "text": "Estás a 1.0% de tocar el Soporte 1 (17.39 USD). Si se rompe, el siguiente soporte está en 16.89 USD."
       },
       "daily": [
-        {
-          "datetime": "2026-08-06",
-          "open": 21.030001,
-          "high": 22.55,
-          "low": 20.573,
-          "close": 21.21,
-          "volume": 16303000
-        },
-        {
-          "datetime": "2026-08-07",
-          "open": 21.94,
-          "high": 22.17,
-          "low": 20.32,
-          "close": 20.52,
-          "volume": 12233300
-        },
-        {
-          "datetime": "2026-08-10",
-          "open": 20.45,
-          "high": 20.46,
-          "low": 19.12,
-          "close": 19.4,
-          "volume": 20892900
-        },
-        {
-          "datetime": "2026-08-11",
-          "open": 23.57,
-          "high": 23.66,
-          "low": 19.34,
-          "close": 20.24,
-          "volume": 76369600
-        },
         {
           "datetime": "2026-08-12",
           "open": 21.58,
@@ -1539,29 +1509,61 @@
         },
         {
           "datetime": "2026-12-10",
-          "open": 18.38,
+          "open": 18.31,
           "high": 18.86,
           "low": 17.5,
           "close": 17.81,
-          "volume": 15323866
+          "volume": 15687300
         },
         {
           "datetime": "2026-12-11",
-          "open": 18.165,
-          "high": 18.18,
-          "low": 16.62,
-          "close": 17.35,
-          "volume": 873978
+          "open": 18.29,
+          "high": 18.29,
+          "low": 16.39,
+          "close": 16.47,
+          "volume": 21016000
+        },
+        {
+          "datetime": "2026-12-14",
+          "open": 16.36,
+          "high": 17.059999,
+          "low": 15.72,
+          "close": 16.17,
+          "volume": 14643200
+        },
+        {
+          "datetime": "2026-12-15",
+          "open": 16.17,
+          "high": 16.84,
+          "low": 15.87,
+          "close": 16.28,
+          "volume": 11044400
+        },
+        {
+          "datetime": "2026-12-16",
+          "open": 16.39,
+          "high": 17.049999,
+          "low": 15.655,
+          "close": 16.74,
+          "volume": 11411400
+        },
+        {
+          "datetime": "2026-12-17",
+          "open": 17.78,
+          "high": 18.34,
+          "low": 17.48,
+          "close": 17.57,
+          "volume": 670645
         }
       ],
-      "updatedAt": 1797010374621,
+      "updatedAt": 1797533315890,
       "error": null
     },
     "SOFI": {
-      "price": 12.87,
+      "price": 12.73,
       "sr": {
         "support": 11.95,
-        "resistance": 13.56463,
+        "resistance": 13.36813,
         "supports": [
           {
             "price": 11.95,
@@ -1571,19 +1573,19 @@
         ],
         "resistances": [
           {
-            "price": 13.56463,
+            "price": 13.36813,
             "n": 1,
             "type": "fib"
           },
           {
-            "price": 13.839999999999998,
+            "price": 13.52,
             "n": 2,
-            "type": "confluencia"
+            "type": "pivot"
           },
           {
-            "price": 14.09,
+            "price": 13.839999999999998,
             "n": 3,
-            "type": "pivot"
+            "type": "confluencia"
           }
         ],
         "quarterlyPivot": {
@@ -1597,41 +1599,9 @@
       "alert": {
         "urgent": false,
         "icon": "◇",
-        "text": "Precio a 7.1% arriba del Soporte 1 (11.95 USD) y 5.4% debajo de la Resistencia 1 (13.56 USD) — sin niveles clave inmediatos que vigilar."
+        "text": "Precio a 6.1% arriba del Soporte 1 (11.95 USD) y 5.0% debajo de la Resistencia 1 (13.37 USD) — sin niveles clave inmediatos que vigilar."
       },
       "daily": [
-        {
-          "datetime": "2026-08-06",
-          "open": 17.94,
-          "high": 18.49,
-          "low": 17.89,
-          "close": 18.1,
-          "volume": 45351100
-        },
-        {
-          "datetime": "2026-08-07",
-          "open": 18.46,
-          "high": 18.535,
-          "low": 18.025,
-          "close": 18.38,
-          "volume": 51642400
-        },
-        {
-          "datetime": "2026-08-10",
-          "open": 18.378,
-          "high": 18.435,
-          "low": 17.99,
-          "close": 18.12,
-          "volume": 38213700
-        },
-        {
-          "datetime": "2026-08-11",
-          "open": 18.21,
-          "high": 18.41,
-          "low": 17.83,
-          "close": 17.98,
-          "volume": 38901400
-        },
         {
           "datetime": "2026-08-12",
           "open": 18.37,
@@ -2310,57 +2280,89 @@
           "high": 13.52,
           "low": 12.57,
           "close": 12.65,
-          "volume": 63057600
+          "volume": 63286700
         },
         {
           "datetime": "2026-12-11",
           "open": 12.7,
-          "high": 12.97,
+          "high": 13.045,
           "low": 12.53,
-          "close": 12.87,
-          "volume": 1128511
+          "close": 12.74,
+          "volume": 62441900
+        },
+        {
+          "datetime": "2026-12-14",
+          "open": 12.87,
+          "high": 13.076,
+          "low": 12.43,
+          "close": 12.45,
+          "volume": 59048900
+        },
+        {
+          "datetime": "2026-12-15",
+          "open": 12.55,
+          "high": 12.59,
+          "low": 12.03,
+          "close": 12.04,
+          "volume": 70819500
+        },
+        {
+          "datetime": "2026-12-16",
+          "open": 12.12,
+          "high": 12.12,
+          "low": 11.7,
+          "close": 11.98,
+          "volume": 52315900
+        },
+        {
+          "datetime": "2026-12-17",
+          "open": 12.265,
+          "high": 12.735,
+          "low": 12.23,
+          "close": 12.73,
+          "volume": 2278615
         }
       ],
-      "updatedAt": 1797010382754,
+      "updatedAt": 1797533323952,
       "error": null
     },
     "TSLA": {
-      "price": 345.97,
+      "price": 376.91,
       "sr": {
-        "support": 345.88,
-        "resistance": 349.32999,
+        "support": 365.48026309,
+        "resistance": 377.07000500000004,
         "supports": [
           {
-            "price": 345.88,
+            "price": 365.48026309,
             "n": 1,
-            "type": "pivot"
-          },
-          {
-            "price": 343.42999499999996,
-            "n": 2,
-            "type": "pivot"
-          },
-          {
-            "price": 339.13785107,
-            "n": 3,
             "type": "confluencia"
+          },
+          {
+            "price": 361.68333,
+            "n": 2,
+            "type": "qpivot"
+          },
+          {
+            "price": 354.049988,
+            "n": 3,
+            "type": "pivot"
           }
         ],
         "resistances": [
           {
-            "price": 349.32999,
+            "price": 377.07000500000004,
             "n": 1,
-            "type": "pivot"
+            "type": "fib"
           },
           {
-            "price": 354.049988,
+            "price": 384.040009,
             "n": 2,
             "type": "pivot"
           },
           {
-            "price": 359.44235382,
+            "price": 388.35649127333335,
             "n": 3,
-            "type": "fib"
+            "type": "confluencia"
           }
         ],
         "quarterlyPivot": {
@@ -2373,44 +2375,12 @@
       },
       "alert": {
         "urgent": true,
-        "icon": "⚠",
+        "icon": "◆",
         "cls": "mixed",
-        "title": "Cerca de un soporte — zona de riesgo",
-        "text": "Estás a 0.0% de tocar el Soporte 1 (345.88 USD). Si se rompe, el siguiente soporte está en 343.43 USD."
+        "title": "Cerca de una resistencia",
+        "text": "Estás a 0.0% de la Resistencia 1 (377.07 USD). Si la rompe, la siguiente resistencia está en 384.04 USD."
       },
       "daily": [
-        {
-          "datetime": "2026-08-06",
-          "open": 317.049988,
-          "high": 323,
-          "low": 315.51999,
-          "close": 319.53,
-          "volume": 26033800
-        },
-        {
-          "datetime": "2026-08-07",
-          "open": 322.34,
-          "high": 333.73001,
-          "low": 321.25,
-          "close": 328.57999,
-          "volume": 39492300
-        },
-        {
-          "datetime": "2026-08-10",
-          "open": 326.60001,
-          "high": 332.049988,
-          "low": 326.14999,
-          "close": 330.88,
-          "volume": 25003800
-        },
-        {
-          "datetime": "2026-08-11",
-          "open": 332.79999,
-          "high": 336.20001,
-          "low": 329.53,
-          "close": 332.81,
-          "volume": 23345200
-        },
         {
           "datetime": "2026-08-12",
           "open": 335,
@@ -3089,57 +3059,89 @@
           "high": 362.45001,
           "low": 345.75,
           "close": 347.87,
-          "volume": 32647600
+          "volume": 32798400
         },
         {
           "datetime": "2026-12-11",
-          "open": 345.65,
-          "high": 352.795,
-          "low": 343.63,
-          "close": 345.97,
-          "volume": 292166
+          "open": 345.82001,
+          "high": 352.95001,
+          "low": 343.60001,
+          "close": 349.17001,
+          "volume": 31249500
+        },
+        {
+          "datetime": "2026-12-14",
+          "open": 357.10001,
+          "high": 370.57999,
+          "low": 349.029999,
+          "close": 362.57001,
+          "volume": 44125600
+        },
+        {
+          "datetime": "2026-12-15",
+          "open": 375.69,
+          "high": 379.019989,
+          "low": 365.64999,
+          "close": 366.17999,
+          "volume": 31219600
+        },
+        {
+          "datetime": "2026-12-16",
+          "open": 371.48999,
+          "high": 371.63,
+          "low": 358.92999,
+          "close": 363.56,
+          "volume": 27234200
+        },
+        {
+          "datetime": "2026-12-17",
+          "open": 373.005,
+          "high": 381.02,
+          "low": 371.19,
+          "close": 376.91,
+          "volume": 482469
         }
       ],
-      "updatedAt": 1797010390885,
+      "updatedAt": 1797533332033,
       "error": null
     },
     "XYZ": {
-      "price": 75.305,
+      "price": 73.66,
       "sr": {
-        "support": 74.82,
-        "resistance": 75.78,
+        "support": 73.074997,
+        "resistance": 73.742325,
         "supports": [
           {
-            "price": 74.82,
+            "price": 73.074997,
             "n": 1,
             "type": "pivot"
           },
           {
-            "price": 73.742325,
+            "price": 72.28,
             "n": 2,
-            "type": "confluencia"
+            "type": "pivot"
           },
           {
-            "price": 73.074997,
+            "price": 69.42,
             "n": 3,
             "type": "pivot"
           }
         ],
         "resistances": [
           {
-            "price": 75.78,
+            "price": 73.742325,
             "n": 1,
+            "type": "confluencia"
+          },
+          {
+            "price": 74.82,
+            "n": 2,
             "type": "pivot"
           },
           {
-            "price": 77.08015,
-            "n": 2,
-            "type": "confluencia"
-          },
-          {
-            "price": 77.73583333333333,
+            "price": 75.78,
             "n": 3,
-            "type": "confluencia"
+            "type": "pivot"
           }
         ],
         "quarterlyPivot": {
@@ -3155,41 +3157,9 @@
         "icon": "⚠",
         "cls": "mixed",
         "title": "Cerca de un soporte — zona de riesgo",
-        "text": "Estás a 0.6% de tocar el Soporte 1 (74.82 USD). Si se rompe, el siguiente soporte está en 73.74 USD."
+        "text": "Estás a 0.8% de tocar el Soporte 1 (73.07 USD). Si se rompe, el siguiente soporte está en 72.28 USD."
       },
       "daily": [
-        {
-          "datetime": "2026-08-06",
-          "open": 83.76,
-          "high": 83.84,
-          "low": 78.5,
-          "close": 79.019997,
-          "volume": 11657600
-        },
-        {
-          "datetime": "2026-08-07",
-          "open": 78.96,
-          "high": 80.040001,
-          "low": 77.92,
-          "close": 79,
-          "volume": 6002000
-        },
-        {
-          "datetime": "2026-08-10",
-          "open": 78.51,
-          "high": 79.89,
-          "low": 78.365,
-          "close": 78.98,
-          "volume": 4207300
-        },
-        {
-          "datetime": "2026-08-11",
-          "open": 78.82,
-          "high": 79.8,
-          "low": 78.24,
-          "close": 79.07,
-          "volume": 3516100
-        },
         {
           "datetime": "2026-08-12",
           "open": 78.58,
@@ -3873,13 +3843,45 @@
         {
           "datetime": "2026-12-11",
           "open": 73.81,
-          "high": 75.91,
-          "low": 73.675,
-          "close": 75.305,
-          "volume": 50424
+          "high": 75.92,
+          "low": 73.51,
+          "close": 74.63,
+          "volume": 3703900
+        },
+        {
+          "datetime": "2026-12-14",
+          "open": 75.19,
+          "high": 76.36,
+          "low": 73.38,
+          "close": 73.38,
+          "volume": 3397100
+        },
+        {
+          "datetime": "2026-12-15",
+          "open": 74,
+          "high": 74.25,
+          "low": 72.18,
+          "close": 72.18,
+          "volume": 5044500
+        },
+        {
+          "datetime": "2026-12-16",
+          "open": 72.23,
+          "high": 73.755,
+          "low": 71.92,
+          "close": 72.76,
+          "volume": 6029300
+        },
+        {
+          "datetime": "2026-12-17",
+          "open": 73.3,
+          "high": 74.59,
+          "low": 72.97,
+          "close": 73.66,
+          "volume": 173318
         }
       ],
-      "updatedAt": 1797010399175,
+      "updatedAt": 1797533340096,
       "error": null
     }
   }
