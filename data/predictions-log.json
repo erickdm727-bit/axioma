@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797989638236,
+  "generatedAt": 1798076399809,
   "records": [
     {
       "id": "CIFR_2026-08-26",
@@ -11014,6 +11014,151 @@
           "lower1Final": 69.98726454204254,
           "upper2Final": 133.79327221048504,
           "lower2Final": 56.39153728903657
+        },
+        "market": null,
+        "fusion": null
+      },
+      "resolved": false,
+      "resolution": null
+    },
+    {
+      "id": "CIFR_2026-12-23",
+      "ticker": "CIFR",
+      "timeframe": "1day",
+      "horizonBars": 130,
+      "calledAt": "2026-12-23",
+      "calledAtDatetime": "2026-12-23",
+      "calledAtTs": 1798076359376,
+      "priceAtCall": 6.9,
+      "methods": {
+        "own": {
+          "method": "analog",
+          "trainingSize": 330,
+          "n": 40,
+          "meanRet": 0.24193200627474468,
+          "pctPositive": 0.525,
+          "direction": "neutral",
+          "centralFinal": 8.78858234166271,
+          "upper1Final": 28.209751989758846,
+          "lower1Final": 2.7380311462584364,
+          "upper2Final": 90.54817675783963,
+          "lower2Final": 0.853017502304355
+        },
+        "market": null,
+        "fusion": null
+      },
+      "resolved": false,
+      "resolution": null
+    },
+    {
+      "id": "RIOT_2026-12-23",
+      "ticker": "RIOT",
+      "timeframe": "1day",
+      "horizonBars": 130,
+      "calledAt": "2026-12-23",
+      "calledAtDatetime": "2026-12-23",
+      "calledAtTs": 1798076367484,
+      "priceAtCall": 17.81,
+      "methods": {
+        "own": {
+          "method": "analog",
+          "trainingSize": 330,
+          "n": 40,
+          "meanRet": 0.24004623545884515,
+          "pctPositive": 0.8,
+          "direction": "bullish",
+          "centralFinal": 22.64199420601478,
+          "upper1Final": 30.587434266528277,
+          "lower1Final": 16.76047415935794,
+          "upper2Final": 41.321057080769464,
+          "lower2Final": 12.406747015767786
+        },
+        "market": null,
+        "fusion": null
+      },
+      "resolved": false,
+      "resolution": null
+    },
+    {
+      "id": "SOFI_2026-12-23",
+      "ticker": "SOFI",
+      "timeframe": "1day",
+      "horizonBars": 130,
+      "calledAt": "2026-12-23",
+      "calledAtDatetime": "2026-12-23",
+      "calledAtTs": 1798076375582,
+      "priceAtCall": 13.305,
+      "methods": {
+        "own": {
+          "method": "analog",
+          "trainingSize": 330,
+          "n": 40,
+          "meanRet": 0.046212586194362464,
+          "pctPositive": 0.3,
+          "direction": "bearish",
+          "centralFinal": 13.934286959974987,
+          "upper1Final": 23.67215219322368,
+          "lower1Final": 8.202226459937592,
+          "upper2Final": 40.215246827394935,
+          "lower2Final": 4.828127847039911
+        },
+        "market": null,
+        "fusion": null
+      },
+      "resolved": false,
+      "resolution": null
+    },
+    {
+      "id": "TSLA_2026-12-23",
+      "ticker": "TSLA",
+      "timeframe": "1day",
+      "horizonBars": 130,
+      "calledAt": "2026-12-23",
+      "calledAtDatetime": "2026-12-23",
+      "calledAtTs": 1798076383690,
+      "priceAtCall": 394.019989,
+      "methods": {
+        "own": {
+          "method": "analog",
+          "trainingSize": 330,
+          "n": 40,
+          "meanRet": 0.08329360413637119,
+          "pctPositive": 0.55,
+          "direction": "neutral",
+          "centralFinal": 428.2449074721558,
+          "upper1Final": 522.4150078222898,
+          "lower1Final": 351.04983208717545,
+          "upper2Final": 637.2929032803688,
+          "lower2Final": 287.76987760548394
+        },
+        "market": null,
+        "fusion": null
+      },
+      "resolved": false,
+      "resolution": null
+    },
+    {
+      "id": "XYZ_2026-12-23",
+      "ticker": "XYZ",
+      "timeframe": "1day",
+      "horizonBars": 130,
+      "calledAt": "2026-12-23",
+      "calledAtDatetime": "2026-12-23",
+      "calledAtTs": 1798076391804,
+      "priceAtCall": 73.88,
+      "methods": {
+        "own": {
+          "method": "analog",
+          "trainingSize": 330,
+          "n": 40,
+          "meanRet": 0.14488066922122456,
+          "pctPositive": 0.725,
+          "direction": "bullish",
+          "centralFinal": 85.39801223204493,
+          "upper1Final": 107.07336534301182,
+          "lower1Final": 68.11050040149378,
+          "upper2Final": 134.25026257901635,
+          "lower2Final": 54.32257898856715
         },
         "market": null,
         "fusion": null
