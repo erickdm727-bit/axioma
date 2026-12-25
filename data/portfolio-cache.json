@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798141587191,
+  "generatedAt": 1798227177970,
   "tickers": {
     "CIFR": {
       "price": 6.89,
@@ -764,18 +764,18 @@
           "high": 6.91,
           "low": 6.345,
           "close": 6.9,
-          "volume": 24903900
+          "volume": 24956300
         },
         {
           "datetime": "2026-12-24",
           "open": 6.8,
           "high": 7.02,
-          "low": 6.73,
+          "low": 6.72,
           "close": 6.89,
-          "volume": 17395953
+          "volume": 17506500
         }
       ],
-      "updatedAt": 1798141547008,
+      "updatedAt": 1798227137401,
       "error": null
     },
     "RIOT": {
@@ -1543,18 +1543,18 @@
           "high": 17.85,
           "low": 16.9,
           "close": 17.81,
-          "volume": 9789000
+          "volume": 9820600
         },
         {
           "datetime": "2026-12-24",
           "open": 17.72,
-          "high": 17.9799,
+          "high": 17.98,
           "low": 17.6,
           "close": 17.63,
-          "volume": 4991507
+          "volume": 5002100
         }
       ],
-      "updatedAt": 1798141555042,
+      "updatedAt": 1798227145538,
       "error": null
     },
     "SOFI": {
@@ -2317,7 +2317,7 @@
           "high": 13.32,
           "low": 12.83,
           "close": 13.305,
-          "volume": 45492200
+          "volume": 45620800
         },
         {
           "datetime": "2026-12-24",
@@ -2325,10 +2325,10 @@
           "high": 13.495,
           "low": 13.3,
           "close": 13.36,
-          "volume": 23482380
+          "volume": 23643600
         }
       ],
-      "updatedAt": 1798141563108,
+      "updatedAt": 1798227153663,
       "error": null
     },
     "TSLA": {
@@ -3096,18 +3096,18 @@
           "high": 394.98999,
           "low": 385.16,
           "close": 394.019989,
-          "volume": 20822700
+          "volume": 20909500
         },
         {
           "datetime": "2026-12-24",
           "open": 399.25,
-          "high": 399.41,
-          "low": 393.029999,
+          "high": 399.5,
+          "low": 393,
           "close": 393.51999,
-          "volume": 13664500
+          "volume": 13762900
         }
       ],
-      "updatedAt": 1798141571151,
+      "updatedAt": 1798227161794,
       "error": null
     },
     "XYZ": {
@@ -3883,10 +3883,10 @@
           "high": 74.99,
           "low": 73.8,
           "close": 74.35,
-          "volume": 1611067
+          "volume": 1620300
         }
       ],
-      "updatedAt": 1798141579187,
+      "updatedAt": 1798227169966,
       "error": null
     }
   }
